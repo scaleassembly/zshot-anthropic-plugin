@@ -1,7 +1,7 @@
 #!/bin/bash -e
 # Regenerates plugins/zshot from a zshot binary. Everything under plugins/zshot
-# is that binary's output (`zshot --install-skill zshot.plugin`); change it in
-# zshot, not here.
+# (except LICENSE and icon.png) comes from that binary
+# (`zshot --install-skill zshot.plugin`); change it in zshot, not here.
 #
 #   ./update.sh [path/to/zshot]     defaults to the zshot on PATH
 #
@@ -18,13 +18,13 @@ trap 'rm -rf "$WORK"' EXIT
 rm -rf "$PLUGIN"
 mkdir -p "$PLUGIN"
 unzip -q "$WORK/zshot.plugin" -d "$PLUGIN"
-# The plugin's own license and icon; zshot carries its own license.
+# Bundle this repo's license and icon; zshot ships its own license.
 cp LICENSE "$PLUGIN/LICENSE"
 cp assets/icon.png "$PLUGIN/.claude-plugin/icon.png"
 
 VERSION="$(sed -n 's/.*"version":"\([^"]*\)".*/\1/p' "$PLUGIN/.claude-plugin/plugin.json")"
 if [ -z "$VERSION" ]; then
-  echo "error: $PLUGIN/.claude-plugin/plugin.json names no version" >&2
+  echo "error: $PLUGIN/.claude-plugin/plugin.json is missing a version" >&2
   exit 1
 fi
 

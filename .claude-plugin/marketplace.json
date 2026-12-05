@@ -1,6 +1,6 @@
 {
   "name": "zshot",
-  "description": "The ZShot plugin: browse the web and capture pages with the zshot CLI.",
+  "description": "ZShot plugin for Claude: browse the web and capture pages with the zshot CLI.",
   "owner": {
     "name": "Scale Assembly"
   },
@@ -8,7 +8,7 @@
     {
       "name": "zshot",
       "source": "./plugins/zshot",
-      "description": "Browse the web and capture pages with the zshot CLI: screenshots, video, Markdown, web archives, performance profiles and agent-driven navigation.",
+      "description": "Browse the web and capture pages with the zshot CLI: screenshots, video, Markdown, web archives, performance profiles, and agent-driven navigation.",
       "homepage": "https://zshot-cli.com"
     }
   ]

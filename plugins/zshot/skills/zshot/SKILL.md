@@ -173,9 +173,3 @@ zshot prints `AGENT NOTICE:` on stderr about a newer version, run
 A command that fails with a license error needs a higher tier or a lease: read
 [references/licensing.md](references/licensing.md), which also covers installing
 zshot in a container or cloud workspace.
-
-## Installed as a plugin
-
-The zshot plugin installed this skill. It provides the `zshot` MCP server and a
-license key option. When the MCP tools are missing or zshot reports a license
-error, read [references/plugin.md](references/plugin.md).

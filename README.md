@@ -1,8 +1,8 @@
 # ZShot plugin for Claude
 
 The [ZShot](https://zshot-cli.com) plugin for Claude Code, Claude Cowork, and
-claude.ai. It gives Claude the `zshot` skill, starts the `zshot` MCP server
-where local MCP servers are supported, and accepts an optional license key.
+claude.ai. It gives Claude the `zshot` skill for browsing the web and capturing
+pages with the `zshot` CLI.
 
 ## Install
 
@@ -16,6 +16,18 @@ In Claude Code:
 The plugin requires the `zshot` CLI. Install it with `npm install -g @zshot/cli`,
 or see <https://zshot-cli.com> for other platforms. In cloud sessions, Claude
 installs `zshot` automatically the first time a task needs it.
+
+## License
+
+Free features need no license. For a paid tier, activate a key from
+<https://zshot-cli.com/purchase/> once on the machine:
+
+```sh
+zshot --license-key KEY
+```
+
+In a cloud session, Claude asks you to confirm a lease of that license from a
+licensed machine; no key is stored in the session.
 
 ## This repository
 
